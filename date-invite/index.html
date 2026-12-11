@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will you be my date?</title>
+    <link rel="stylesheet" href="date-style.css">
+</head>
+<body>
+    <main class="container">
+        <h1 class="question-text">Will you be my date?</h1>
+
+        <div class="buttons">
+            <button type="button" class="yes-button" onclick="handleYesClick()">Yes</button>
+            <button type="button" class="no-button" onclick="handleNoClick()">No</button>
+        </div>
+
+        <div class="mascot-box" aria-hidden="true">
+            <!-- Animated Cute Blue Cat SVG matching the video -->
+            <svg class="cute-cat" viewBox="0 0 260 220" xmlns="http://www.w3.org/2000/svg">
+                <!-- Floating pink heart above head -->
+                <path class="floating-heart" d="M130 38 C130 30, 118 24, 112 32 C106 40, 130 54, 130 54 C130 54, 154 40, 148 32 C142 24, 130 30, 130 38 Z" fill="#ff7eb3"/>
+
+                <!-- Cat body and fluffy fur tufts -->
+                <g class="cat-body">
+                    <!-- Left ear -->
+                    <path d="M72 95 L64 56 L102 78 Z" fill="#3da9fc" stroke="#1d3557" stroke-width="5" stroke-linejoin="round"/>
+                    <path d="M76 89 L71 67 L93 80 Z" fill="#ffb3c6"/>
+                    <!-- Right ear -->
+                    <path d="M188 95 L196 56 L158 78 Z" fill="#3da9fc" stroke="#1d3557" stroke-width="5" stroke-linejoin="round"/>
+                    <path d="M184 89 L189 67 L167 80 Z" fill="#ffb3c6"/>
+
+                    <!-- Fluffy chubby body -->
+                    <path d="M62 155 C48 152, 48 138, 60 132 C50 122, 56 108, 68 106 C74 82, 102 72, 130 72 C158 72, 186 82, 192 106 C204 108, 210 122, 200 132 C212 138, 212 152, 198 155 C208 168, 200 186, 182 188 L78 188 C60 186, 52 168, 62 155 Z"
+                          fill="#3da9fc" stroke="#1d3557" stroke-width="5" stroke-linejoin="round"/>
+
+                    <!-- Belly patch -->
+                    <ellipse cx="130" cy="166" rx="44" ry="20" fill="#90e0ef"/>
+
+                    <!-- Eyes -->
+                    <circle cx="104" cy="122" r="7.5" fill="#1d3557"/>
+                    <circle cx="101.5" cy="119.5" r="2.5" fill="#ffffff"/>
+                    <circle cx="156" cy="122" r="7.5" fill="#1d3557"/>
+                    <circle cx="153.5" cy="119.5" r="2.5" fill="#ffffff"/>
+
+                    <!-- Rosy cheeks -->
+                    <ellipse cx="86" cy="133" rx="10" ry="6" fill="#ff8fab" opacity="0.85"/>
+                    <ellipse cx="174" cy="133" rx="10" ry="6" fill="#ff8fab" opacity="0.85"/>
+
+                    <!-- Cute cat mouth -->
+                    <path d="M120 131 Q125 137 130 131 Q135 137 140 131" fill="none" stroke="#1d3557" stroke-width="4" stroke-linecap="round"/>
+
+                    <!-- Little paws -->
+                    <ellipse cx="94" cy="186" rx="14" ry="8" fill="#3da9fc" stroke="#1d3557" stroke-width="4.5"/>
+                    <ellipse cx="166" cy="186" rx="14" ry="8" fill="#3da9fc" stroke="#1d3557" stroke-width="4.5"/>
+                </g>
+            </svg>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

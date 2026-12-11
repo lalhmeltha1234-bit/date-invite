@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knew you would say yes!</title>
+    <link rel="stylesheet" href="yes-style.css">
+</head>
+<body>
+    <main class="container">
+        <h1 class="header-text">Knew you would say yes!</h1>
+
+        <div class="hug-box" aria-hidden="true">
+            <svg class="hug-svg" viewBox="0 0 280 220" xmlns="http://www.w3.org/2000/svg">
+                <path class="heart h1" d="M75 55 C75 48, 65 43, 60 50 C55 57, 75 68, 75 68 C75 68, 95 57, 90 50 C85 43, 75 48, 75 55 Z" fill="#ff4d6d"/>
+                <path class="heart h2" d="M210 48 C210 41, 200 36, 195 43 C190 50, 210 61, 210 61 C210 61, 230 50, 225 43 C220 36, 210 41, 210 48 Z" fill="#ff4d6d"/>
+                <path class="heart h3" d="M142 26 C142 20, 134 16, 130 22 C126 28, 142 37, 142 37 C142 37, 158 28, 154 22 C150 16, 142 20, 142 26 Z" fill="#ff758f"/>
+
+                <g class="hug-group">
+                    <ellipse cx="145" cy="52" rx="12" ry="30" transform="rotate(-12 145 52)" fill="#ffffff" stroke="#1d3557" stroke-width="5"/>
+                    <ellipse cx="145" cy="54" rx="6" ry="18" transform="rotate(-12 145 54)" fill="#ffb3c6"/>
+                    <ellipse cx="178" cy="54" rx="12" ry="30" transform="rotate(14 178 54)" fill="#ffffff" stroke="#1d3557" stroke-width="5"/>
+                    <ellipse cx="178" cy="56" rx="6" ry="18" transform="rotate(14 178 56)" fill="#ffb3c6"/>
+
+                    <path d="M115 102 C115 74, 205 74, 208 112 C215 132, 212 182, 190 188 L112 188 Z"
+                          fill="#ffffff" stroke="#1d3557" stroke-width="5" stroke-linejoin="round"/>
+                    <path d="M146 102 Q153 95 160 102" fill="none" stroke="#1d3557" stroke-width="4" stroke-linecap="round"/>
+                    <path d="M174 102 Q181 95 188 102" fill="none" stroke="#1d3557" stroke-width="4" stroke-linecap="round"/>
+                    <ellipse cx="188" cy="112" rx="8" ry="5" fill="#ff8fab"/>
+
+                    <path d="M74 114 L68 82 L98 100 Z" fill="#3da9fc" stroke="#1d3557" stroke-width="5" stroke-linejoin="round"/>
+                    <path d="M156 114 L162 82 L132 100 Z" fill="#3da9fc" stroke="#1d3557" stroke-width="5" stroke-linejoin="round"/>
+                    <path d="M66 158 C56 140, 66 102, 115 102 C164 102, 174 140, 164 158 C170 174, 162 188, 146 188 L84 188 C68 188, 60 174, 66 158 Z"
+                          fill="#3da9fc" stroke="#1d3557" stroke-width="5" stroke-linejoin="round"/>
+
+                    <path d="M88 134 L98 140 L88 146" fill="none" stroke="#1d3557" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M142 134 L132 140 L142 146" fill="none" stroke="#1d3557" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                    <ellipse cx="82" cy="150" rx="9" ry="5" fill="#ff8fab"/>
+                    <ellipse cx="148" cy="150" rx="9" ry="5" fill="#ff8fab"/>
+                    <path d="M107 146 Q115 154 123 146" fill="none" stroke="#1d3557" stroke-width="4" stroke-linecap="round"/>
+
+                    <path d="M188 132 C165 130, 134 134, 128 148 C124 158, 142 164, 178 158"
+                          fill="#ffffff" stroke="#1d3557" stroke-width="5" stroke-linecap="round"/>
+                </g>
+            </svg>
+        </div>
+
+        <p class="notify-note">Confirm on WhatsApp so the sender knows you clicked Yes!</p>
+        <a id="wa-confirm-btn" class="wa-confirm-btn" href="#" target="_blank" rel="noopener">
+            Send "YES ❤️" on WhatsApp
+        </a>
+    </main>
+
+    <script>
+        (function () {
+            const params = new URLSearchParams(window.location.search);
+            const fromUrl = (params.get("wa") || "").replace(/\D/g, "");
+            const fromStorage = (localStorage.getItem("dateInviteWaNumber") || "").replace(/\D/g, "");
+            const waNumber = fromUrl.length >= 10 ? fromUrl : (fromStorage.length >= 10 ? fromStorage : "919862000000");
+
+            const text = "Yes! I will be your date ❤️";
+            const waUrl = `https://wa.me/${waNumber}?text=${encodeURIComponent(text)}`;
+
+            const btn = document.getElementById("wa-confirm-btn");
+            btn.href = waUrl;
+
+            setTimeout(function () {
+                window.location.href = waUrl;
+            }, 1500);
+        })();
+    </script>
+</body>
+</html>

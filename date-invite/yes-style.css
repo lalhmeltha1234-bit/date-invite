@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f9e3e3;
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.header-text {
+    font-size: 2.3rem;
+    color: #d32f2f;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.hug-box {
+    width: 260px;
+    max-width: 85vw;
+    margin-bottom: 16px;
+}
+
+.hug-svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.hug-group {
+    animation: cuddle 1.6s ease-in-out infinite;
+    transform-origin: center bottom;
+}
+
+.heart {
+    animation: popHeart 1.5s ease-in-out infinite;
+}
+
+.h2 {
+    animation-delay: 0.4s;
+}
+
+.h3 {
+    animation-delay: 0.8s;
+}
+
+@keyframes cuddle {
+    0%, 100% {
+        transform: scale(1, 1);
+    }
+    50% {
+        transform: scale(1.03, 0.97);
+    }
+}
+
+@keyframes popHeart {
+    0%, 100% {
+        transform: translateY(0) scale(1);
+    }
+    50% {
+        transform: translateY(-6px) scale(1.15);
+    }
+}
+
+.notify-note {
+    color: #7f1d1d;
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.wa-confirm-btn {
+    display: inline-block;
+    background-color: #25d366;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 12px 24px;
+    border-radius: 999px;
+    font-size: 1rem;
+    box-shadow: 0 6px 16px rgba(37, 211, 102, 0.35);
+    transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.wa-confirm-btn:hover {
+    background-color: #1ebe5d;
+    transform: translateY(-2px);
+}
